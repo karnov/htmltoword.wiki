@@ -141,4 +141,13 @@ Specifies the color of the border. Values are given as hex values (in RRGGBB for
 
 #### [size]
 Specifies the width of the border. 
-The gem seems to multiply whatever value you supply by 6. I nothing or 0 is entered then it uses 6. 
+The gem seems to multiply whatever value you supply by 6. I nothing or 0 is entered then it uses 6.
+
+### List formatting options
+A 'list-style-type' inline style directly on the tag is partially supported.
+Further testing is required however the formats below definitely work.
+* bullet
+* circle
+* square
+* disc
+ 
